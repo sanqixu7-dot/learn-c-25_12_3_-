@@ -1,31 +1,75 @@
-﻿
-Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36623.8 d17.14
-MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "结构体12_3", "结构体12_3\结构体12_3.vcxproj", "{B0E5F2CA-367A-48C7-8D27-628FACED0071}"
-EndProject
-Global
-	GlobalSection(SolutionConfigurationPlatforms) = preSolution
-		Debug|x64 = Debug|x64
-		Debug|x86 = Debug|x86
-		Release|x64 = Release|x64
-		Release|x86 = Release|x86
-	EndGlobalSection
-	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{B0E5F2CA-367A-48C7-8D27-628FACED0071}.Debug|x64.ActiveCfg = Debug|x64
-		{B0E5F2CA-367A-48C7-8D27-628FACED0071}.Debug|x64.Build.0 = Debug|x64
-		{B0E5F2CA-367A-48C7-8D27-628FACED0071}.Debug|x86.ActiveCfg = Debug|Win32
-		{B0E5F2CA-367A-48C7-8D27-628FACED0071}.Debug|x86.Build.0 = Debug|Win32
-		{B0E5F2CA-367A-48C7-8D27-628FACED0071}.Release|x64.ActiveCfg = Release|x64
-		{B0E5F2CA-367A-48C7-8D27-628FACED0071}.Release|x64.Build.0 = Release|x64
-		{B0E5F2CA-367A-48C7-8D27-628FACED0071}.Release|x86.ActiveCfg = Release|Win32
-		{B0E5F2CA-367A-48C7-8D27-628FACED0071}.Release|x86.Build.0 = Release|Win32
-	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
-	EndGlobalSection
-	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {E861B6B5-25D9-4C08-862F-E7C92CF33D5E}
-	EndGlobalSection
-EndGlobal
+#define _CRT_SECURE_NO_WARNINGS 1
+#include <stdio.h>
+
+
+//struct -- 结构体关键字  Stu - 结构体标签  struct Stu - 结构体*类型*
+//typedef struct Stu
+//{
+//	char name[20];
+//	short age;
+//	char tele[12];
+//	char sex[5];
+//}Stu;
+//
+//int main()
+//{
+//	Stu s1 = { "张三",20,"15171189436","男" };
+//	struct Stu s2 = {"旺财", 30, "123", "保密" };
+//
+//	return 0;
+//}
+
+//struct S 
+//{
+//	int a;
+//	char c;
+//	char arr[20];
+//	double d;
+//};
+//
+//struct T
+//{
+//	char ch[10];
+//	struct S s;
+//	char* pc;
+//};
+
+
+//int main()
+//{
+//	char arr[] = "Hello world\n";
+//	struct T t = { "hehe",{100,'w',"Hello bit",3.14},arr };
+//	printf("%s\n", t.ch);
+//	printf("%s\n", t.s.arr);
+//	printf("%lf\n", t.s.d);
+//	printf("%s\n", t.pc);
+//
+//	return 0;
+//}
+
+typedef struct Stu
+{
+	char name[20];
+	short age;
+	char tele[12];
+	char sex[5];
+}Stu;
+
+void Print1(Stu s)
+{
+	printf("%s\n", s.name);
+	printf("%d\n", s.age);
+	printf("%s\n", s.tele);
+	printf("%s\n", s.sex);
+}
+
+int main()
+{
+	Stu s = { "李四",40,"155988868882","男" };
+	Print1(s);
+	return 0;
+}
+
+
+
+
